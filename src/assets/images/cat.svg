@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bodyGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffb98a"/>
+      <stop offset="100%" stop-color="#e88a4a"/>
+    </radialGradient>
+    <radialGradient id="bellyGrad" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fff5e8"/>
+      <stop offset="100%" stop-color="#ffd9b3"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Tail -->
+  <path d="M 160 150 Q 195 130 185 95 Q 178 75 165 80" fill="none" stroke="#e88a4a" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Body -->
+  <ellipse cx="100" cy="150" rx="55" ry="50" fill="url(#bodyGrad)"/>
+  <ellipse cx="100" cy="160" rx="35" ry="32" fill="url(#bellyGrad)"/>
+
+  <!-- Legs -->
+  <ellipse cx="75" cy="195" rx="14" ry="18" fill="#e88a4a"/>
+  <ellipse cx="125" cy="195" rx="14" ry="18" fill="#e88a4a"/>
+  <ellipse cx="75" cy="205" rx="11" ry="8" fill="#fff5e8"/>
+  <ellipse cx="125" cy="205" rx="11" ry="8" fill="#fff5e8"/>
+
+  <!-- Arms -->
+  <ellipse cx="55" cy="135" rx="11" ry="22" fill="#e88a4a" transform="rotate(-25 55 135)"/>
+  <ellipse cx="145" cy="135" rx="11" ry="22" fill="#e88a4a" transform="rotate(25 145 135)"/>
+
+  <!-- Head -->
+  <circle cx="100" cy="80" r="50" fill="url(#bodyGrad)"/>
+
+  <!-- Ears -->
+  <polygon points="60,50 70,15 90,40" fill="#e88a4a"/>
+  <polygon points="140,50 130,15 110,40" fill="#e88a4a"/>
+  <polygon points="65,45 73,25 83,40" fill="#ffb3b3"/>
+  <polygon points="135,45 127,25 117,40" fill="#ffb3b3"/>
+
+  <!-- Cheeks -->
+  <circle cx="72" cy="92" r="8" fill="#ffb3b3" opacity="0.6"/>
+  <circle cx="128" cy="92" r="8" fill="#ffb3b3" opacity="0.6"/>
+
+  <!-- Eyes -->
+  <ellipse cx="82" cy="78" rx="7" ry="9" fill="#1a1a1a"/>
+  <ellipse cx="118" cy="78" rx="7" ry="9" fill="#1a1a1a"/>
+  <circle cx="84" cy="75" r="2.5" fill="#fff"/>
+  <circle cx="120" cy="75" r="2.5" fill="#fff"/>
+
+  <!-- Nose -->
+  <path d="M 96 88 L 104 88 L 100 94 Z" fill="#ff8888"/>
+
+  <!-- Mouth -->
+  <path d="M 100 94 Q 92 102 86 98" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 100 94 Q 108 102 114 98" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Whiskers -->
+  <line x1="50" y1="88" x2="72" y2="90" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="50" y1="95" x2="72" y2="94" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="150" y1="88" x2="128" y2="90" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="150" y1="95" x2="128" y2="94" stroke="#1a1a1a" stroke-width="1"/>
+</svg>
